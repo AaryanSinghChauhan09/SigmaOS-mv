@@ -18,7 +18,7 @@ name = "mv"
 path = "src/main.rs"
 
 [dependencies]
-sigmaos-cp = { path = "../SigmaOS-cp" }
+sigmaos-cp = { git = "https://github.com/AaryanSinghChauhan09/SigmaOS-cp.git", rev = "635c2a330622521fbbdacb0d258ea753f1490fa8" }
 
 [dev-dependencies]
 pretty_assertions = "1.4"

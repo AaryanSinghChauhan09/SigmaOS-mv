@@ -21,6 +21,7 @@ dependencies = [
 [[package]]
 name = "sigmaos-cp"
 version = "0.1.0"
+source = "git+https://github.com/AaryanSinghChauhan09/SigmaOS-cp.git?rev=635c2a330622521fbbdacb0d258ea753f1490fa8#635c2a330622521fbbdacb0d258ea753f1490fa8"
 
 [[package]]
 name = "sigmaos-mv"
