@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - mv(1)-compatible file move/rename
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-mv-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
