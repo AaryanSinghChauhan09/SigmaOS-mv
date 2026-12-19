@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mv-maintenance
-description: Maintain SigmaOS-mv (system): mv(1)-compatible file move/rename
+description: "Maintain SigmaOS-mv (system): mv(1)-compatible file move/rename"
 ---
 
 # SigmaOS-mv Maintenance & Parity Skill
