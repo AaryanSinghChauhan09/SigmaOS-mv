@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  mv
+- Provides:  `mv`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
