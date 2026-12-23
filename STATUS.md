@@ -30,6 +30,22 @@
 See `AGENTS.md` — it is the authoritative rule set (build/test gates, no-unsafe, AAA tests,
 GPL-3.0-or-later, SigmaOS identity, no upstream references, fail-fast, secure defaults).
 
+## Debian-Track Readiness (Debian/Mint-style stability)
+
+`sigmaos-mv` moves/renames files used by Debian-track packaging flows:
+
+- [ ] Signed `.deb` publish into `trixie-sigmaos` via `SigmaOS-pkgs-deb/scripts/publish-deb.sh` (maintainer GPG key `SIGMAOS_DEB_SIGN_KEY` from CI secrets).
+- [ ] Repo served over HTTPS at `SIGMAOS_DEB_REPO_URL`; referenced when building the Debian live image.
+- [ ] Installed-system verification on clean trixie: `apt install sigmaos-mv`; `piuparts` install/upgrade and `autopkgtest` smoke green in CI.
+- [ ] mv behavior byte-identical to Debian `coreutils` mv on trixie (-i/-f/-n/-v, --backup, exit codes).
+
+## Maintenance & R&D (Debian-like stability)
+
+- Track Debian `coreutils` stable releases and backport safe move semantics compatible with SigmaOS identity.
+- Maintain a compatibility matrix: every mv flag vs. Debian reference behavior, with exit-code fidelity notes.
+- Regression watch: run mv tests on every Debian point release in CI; record results in `wiki/Regression-matrix.md`.
+- Research: reproducible move output for deterministic package-relocation fixtures.
+
 <!-- sigmaos-whats-next:begin -->
 
 ## What's next
